@@ -1,16 +1,52 @@
-## Hi there 👋
+# Maya Buto
 
-<!--
-**butomaya12-wq/butomaya12-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Systems Architect / AI Engineer**
 
-Here are some ideas to get you started:
+I design and build custom AI systems, agents, and operational workflows for business — from data contracts and orchestration to interfaces, validation, and production-oriented delivery.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My focus is not on isolated chatbots. I work on systems that connect AI with real business processes: field operations, decision workflows, lead qualification, internal tools, document generation, and automation.
+
+## Selected projects
+
+### [FieldOps AI](https://github.com/butomaya12-wq/fieldops-ai--release-1)
+A field-operations workflow that turns mixed field evidence — sheets, sketches, voice notes, and human review — into a structured Job Graph and role-specific execution outputs.
+
+**Key ideas:** evidence-grounded extraction, provenance, human-in-the-loop validation, critical-exception handling, deterministic Job Graph, client/materials/crew outputs.
+
+**Stack:** TypeScript, React, Vite, Supabase, Tailwind CSS.
+
+### [AI Investment Council](https://github.com/butomaya12-wq/ai-investment-council)
+Evidence-grounded decision-integrity architecture for an AI-assisted investment workflow.
+
+The current public foundation focuses on deterministic contracts, canonical serialization, validation boundaries, schemas, hashes, and reproducible evidence before agentic market/research logic is added.
+
+**Stack:** Python, JSON Schema, deterministic validation and evidence tooling.
+
+## What I build
+
+- Custom AI systems and AI agents
+- Multi-step agentic workflows
+- Business-process automation
+- Internal operational tools and interfaces
+- LLM + API integrations
+- Data validation and decision-support systems
+- Human-in-the-loop workflows
+- Evidence, QA, and production-readiness layers
+
+## Engineering principles
+
+I care about systems that are useful after the demo.
+
+That means clear source-of-truth rules, explicit state transitions, validation, traceability, role boundaries, reproducible tests, and honest status reporting. If something is not proven, I prefer to mark it as unknown rather than present it as complete.
+
+## Tools & technologies
+
+`Python` · `TypeScript` · `React` · `Supabase` · `n8n` · `REST APIs` · `LLMs` · `Google Workspace` · `AppSheet`
+
+## Current direction
+
+Building stronger production-oriented AI systems, participating in international engineering challenges, and turning each serious build into public, inspectable proof of work.
+
+---
+
+**Open to selected collaborations on custom AI systems and complex business automation.**
