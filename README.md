@@ -1,8 +1,12 @@
 # Maya Buto
 
-**AI Systems Architect / AI Engineer**
+**Бизнес-анализ и автоматизация процессов · Business Analysis & AI Systems Architecture**
 
-**For recruiters / Для рекрутеров:** [Портфолио бизнес-анализа и оптимизации процессов (RU)](business-analysis/README.md) — AS IS / TO BE, requirements, business rules, acceptance scenarios, and e-commerce operations.
+**Для рекрутеров / For recruiters:** [Портфолио бизнес-анализа и оптимизации процессов (RU)](business-analysis/README.md) — AS IS / TO BE, BPMN, UML, требования, бизнес-правила, сценарии приёмки и e-commerce.
+
+Магистр экономики, бакалавр юриспруденции, предпринимательский опыт в операционном управлении и e-commerce. Специализируюсь на анализе процессов и проектировании прикладных автоматизаций: от бизнес-задачи и требований до проверенного рабочего сценария. Интересуют удалённые роли в бизнес-анализе, оптимизации и автоматизации процессов, операционном управлении.
+
+**AI systems engineering portfolio (EN):**
 
 I design and build custom AI systems, agents, and operational workflows for business — from data contracts and orchestration to interfaces, validation, and production-oriented delivery.
 
