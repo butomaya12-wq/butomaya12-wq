@@ -1,0 +1,15 @@
+@startuml
+title Beauty AI Agent — Component Diagram
+left to right direction
+component "Instagram" as IG
+component "ManyChat" as MC
+component "n8n" as N8N
+component "AI Agent" as AI
+database "Google Sheets" as DB
+component "Telegram" as TG
+IG -- MC : Клиентские коммуникации
+MC -- N8N : Webhook и передача ответов
+N8N -- AI : Обработка запросов
+N8N -- DB : Поиск информации по кейсам
+N8N -- TG : Передача квалифицированной заявки менеджеру
+@enduml
