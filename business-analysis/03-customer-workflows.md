@@ -29,6 +29,18 @@ flowchart TD
 
 Это аналитическая TO BE схема, а не экспорт исполняемой конфигурации. Ответ в Instagram проходит через интеграционные сервисы; AI не обладает прямым автономным доступом к аккаунту. Google Sheets — источник/учёт структурированных данных, Telegram — канал уведомления.
 
+### UML-диаграммы
+
+**[Use Case — PlantUML](diagrams/beauty-use-case.puml)**: клиент оставляет заявку или получает консультацию; специалист обрабатывает сложное обращение и получает уведомление.
+
+![Beauty AI Agent — UML Use Case](diagrams/beauty-use-case.svg)
+
+**[Component Diagram — PlantUML](diagrams/beauty-components.puml)**: интеграции и компоненты, n8n как оркестратор.
+
+![Beauty AI Agent — UML Component Diagram](diagrams/beauty-components.svg)
+
+Модели восстановлены по предоставленным диаграммам; они не представляют экспорт исполняемой конфигурации. [Все BPMN и UML-артефакты](diagrams/README.md).
+
 ### Функциональные требования и критерии
 
 | ID | Требование | Проверка |
