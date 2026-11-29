@@ -1,0 +1,16 @@
+@startuml
+title Beauty AI Agent — Use Case
+left to right direction
+actor "Клиент" as Client
+actor "Специалист" as Specialist
+rectangle "Beauty AI Agent" {
+ usecase "Оставить заявку" as UC1
+ usecase "Получить консультацию" as UC2
+ usecase "Обработать сложное обращение" as UC3
+ usecase "Получить уведомление" as UC4
+}
+Client -- UC1
+Client -- UC2
+Specialist -- UC3
+Specialist -- UC4
+@enduml
