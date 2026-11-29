@@ -2,6 +2,8 @@
 
 **AI Systems Architect / AI Engineer**
 
+**For recruiters / Для рекрутеров:** [Портфолио бизнес-анализа и оптимизации процессов (RU)](business-analysis/README.md) — AS IS / TO BE, requirements, business rules, acceptance scenarios, and e-commerce operations.
+
 I design and build custom AI systems, agents, and operational workflows for business — from data contracts and orchestration to interfaces, validation, and production-oriented delivery.
 
 My focus is not on isolated chatbots. I work on systems that connect AI with real business processes: field operations, decision workflows, lead qualification, internal tools, document generation, and automation.
