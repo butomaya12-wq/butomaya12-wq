@@ -1,0 +1,16 @@
+@startuml
+title Система электронных замеров
+left to right direction
+actor "Менеджер" as Manager
+actor "Замерщик" as Worker
+rectangle "Система электронных замеров" {
+ usecase "Внести результаты замеров" as UC1
+ usecase "Передать замеры на проверку" as UC2
+ usecase "Проверить замеры" as UC3
+ usecase "Утвердить заказ" as UC4
+}
+Worker -- UC1
+Worker -- UC2
+Manager -- UC3
+Manager -- UC4
+@enduml
